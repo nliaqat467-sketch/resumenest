@@ -238,9 +238,9 @@ export async function deleteAccountAction(_prev: ActionState, formData: FormData
   // CV photos live in one folder per CV: resume-photos/<user>/<cv>/<file>
   const cvPhotos = admin.storage.from("resume-photos");
   const { data: cvFolders } = await cvPhotos.list(ctx.user.id);
-  for (const folder of cvFolders ?? []) {
+  for (const folder of (cvFolders ?? []) as { name: string }[]) {
     const { data: inner } = await cvPhotos.list(`${ctx.user.id}/${folder.name}`);
-    if (inner?.length) await cvPhotos.remove(inner.map((file) => `${ctx.user.id}/${folder.name}/${file.name}`));
+    if (inner?.length) await cvPhotos.remove(inner.map((file: { name: string }) => `${ctx.user.id}/${folder.name}/${file.name}`));
   }
   const { error } = await admin.auth.admin.deleteUser(ctx.user.id);
   if (error) return { ok: false, message: "We couldn't delete your account. Nothing was deleted. Please try again or contact support." };

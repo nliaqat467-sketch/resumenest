@@ -177,11 +177,11 @@ export async function deleteUserAction(userId: string, confirmEmail: string): Pr
   for (const bucket of ["avatars", "resume-photos"] as const) {
     const store = service.storage.from(bucket);
     const { data: top } = await store.list(userId);
-    for (const entry of top ?? []) {
+    for (const entry of (top ?? []) as { name: string }[]) {
       const { data: inner } = await store.list(`${userId}/${entry.name}`);
-      if (inner?.length) await store.remove(inner.map((f) => `${userId}/${entry.name}/${f.name}`));
+      if (inner?.length) await store.remove(inner.map((f: { name: string }) => `${userId}/${entry.name}/${f.name}`));
     }
-    if (top?.length) await store.remove(top.map((f) => `${userId}/${f.name}`));
+    if (top?.length) await store.remove(top.map((f: { name: string }) => `${userId}/${f.name}`));
   }
   const { error } = await service.auth.admin.deleteUser(userId);
   if (error) return { ok: false, message: "The account couldn't be deleted. Please try again." };
