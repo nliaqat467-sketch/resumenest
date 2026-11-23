@@ -1,0 +1,410 @@
+@import "tailwindcss";
+
+/* =====================================================================
+   RESUMENEST — DESIGN SYSTEM
+   ---------------------------------------------------------------------
+   1. Brand tokens (@theme)        → bg-brand-purple, text-ink, shadow-card …
+   2. Semantic light/dark tokens   → bg-surface, text-fg, border-line …
+   3. Typography scale (@utility)  → type-display, type-h2, type-lead …
+   4. Effects & gradients          → bg-brand-gradient, text-gradient, glass …
+   See the live style guide at /design-system.
+   ===================================================================== */
+
+@theme static {
+  /* --- Brand palette --------------------------------------------------- */
+  --color-brand-purple: #7c3aed; /* Electric Purple — primary */
+  --color-brand-purple-dark: #6d28d9;
+  --color-brand-purple-light: #a78bfa;
+  --color-brand-blue: #2563eb; /* Vibrant Blue — secondary */
+  --color-brand-blue-light: #60a5fa;
+  --color-brand-pink: #ec4899; /* Soft Pink — accent */
+  --color-brand-pink-light: #f9a8d4;
+
+  /* --- Neutrals -------------------------------------------------------- */
+  --color-ink: #111827; /* Deep Navy — headings and dark text */
+  --color-ink-soft: #4b5563; /* Body text */
+  --color-mist: #f5f3ff; /* Lavender — soft backgrounds */
+  --color-night: #0b1020; /* Dark background */
+  --color-night-raised: #131a33;
+
+  /* --- Status ---------------------------------------------------------- */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+
+  /* --- Radius ---------------------------------------------------------- */
+  --radius-4xl: 2rem;
+  --radius-5xl: 2.5rem;
+
+  /* --- Shadows (elevation scale) -------------------------------------- */
+  --shadow-xs: 0 1px 2px rgb(17 24 39 / 0.06);
+  --shadow-card: 0 1px 2px rgb(17 24 39 / 0.04), 0 12px 32px -12px rgb(46 28 120 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(17 24 39 / 0.04), 0 28px 56px -20px rgb(46 28 120 / 0.32);
+  --shadow-glow: 0 18px 44px -14px rgb(124 58 237 / 0.55);
+  --shadow-glow-pink: 0 18px 44px -14px rgb(236 72 153 / 0.5);
+  --shadow-glow-blue: 0 18px 44px -14px rgb(37 99 235 / 0.5);
+
+  /* --- Motion ---------------------------------------------------------- */
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 10s ease-in-out infinite;
+  --animate-shimmer: shimmer 2.4s ease-in-out infinite;
+  --animate-spin-slow: spin 24s linear infinite;
+  --animate-gradient-pan: gradient-pan 8s ease infinite;
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-pulse-ring: pulse-ring 2.6s ease-out infinite;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-12px);
+    }
+  }
+  @keyframes shimmer {
+    0%,
+    100% {
+      opacity: 0.4;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+  @keyframes gradient-pan {
+    0%,
+    100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes pulse-ring {
+    0% {
+      transform: scale(0.9);
+      opacity: 0.7;
+    }
+    100% {
+      transform: scale(1.6);
+      opacity: 0;
+    }
+  }
+}
+
+/* Fonts are loaded in src/app/layout.tsx with next/font and exposed as CSS variables. */
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-sora), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Semantic colors: they switch automatically inside [data-theme="dark"]. */
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-line: var(--line);
+}
+
+/* ------------------------------------------------------------------ */
+/* Light / dark theme foundations                                     */
+/* ------------------------------------------------------------------ */
+:root,
+[data-theme="light"] {
+  --surface: #ffffff;
+  --surface-muted: #f5f3ff;
+  --fg: #111827;
+  --fg-muted: #4b5563;
+  --line: rgb(17 24 39 / 0.08);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --surface: #131a33;
+  --surface-muted: #0b1020;
+  --fg: #f8fafc;
+  --fg-muted: rgb(226 232 240 / 0.7);
+  --line: rgb(255 255 255 / 0.1);
+  color-scheme: dark;
+}
+
+/* ------------------------------------------------------------------ */
+/* Base                                                               */
+/* ------------------------------------------------------------------ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    background: #ffffff;
+    color: var(--color-ink);
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: rgb(124 58 237 / 0.22);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-purple);
+    outline-offset: 2px;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Typography scale (fluid: scales smoothly from phone to desktop)    */
+/* ------------------------------------------------------------------ */
+@utility type-display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 1.6rem + 4vw, 4.6rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+@utility type-h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.1rem, 1.5rem + 3vw, 3.6rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+@utility type-h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.85rem, 1.4rem + 2.2vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+@utility type-h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.15rem, 1.05rem + 0.5vw, 1.4rem);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+@utility type-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+@utility type-lead {
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.175rem);
+  line-height: 1.7;
+}
+@utility type-body {
+  font-size: 0.975rem;
+  line-height: 1.65;
+}
+@utility type-caption {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+/* Section spacing system */
+@utility section-y {
+  padding-block: clamp(4.5rem, 3rem + 6vw, 7.5rem);
+}
+@utility section-y-sm {
+  padding-block: clamp(3rem, 2rem + 4vw, 5rem);
+}
+
+/* ------------------------------------------------------------------ */
+/* Gradients & effects                                                */
+/* ------------------------------------------------------------------ */
+@utility text-gradient {
+  background-image: linear-gradient(100deg, var(--color-brand-purple) 0%, var(--color-brand-blue) 50%, var(--color-brand-pink) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Animated version for hero words */
+@utility text-gradient-animated {
+  background-image: linear-gradient(
+    100deg,
+    var(--color-brand-purple),
+    var(--color-brand-blue),
+    var(--color-brand-pink),
+    var(--color-brand-purple)
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: var(--animate-gradient-pan);
+}
+
+@utility text-gradient-light {
+  background-image: linear-gradient(100deg, #c4b5fd, #93c5fd 50%, #f9a8d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility bg-brand-gradient {
+  background-image: linear-gradient(120deg, var(--color-brand-purple), var(--color-brand-blue) 55%, var(--color-brand-pink));
+}
+
+@utility bg-brand-gradient-animated {
+  background-image: linear-gradient(
+    120deg,
+    var(--color-brand-purple),
+    var(--color-brand-blue),
+    var(--color-brand-pink),
+    var(--color-brand-purple)
+  );
+  background-size: 300% 300%;
+  animation: var(--animate-gradient-pan);
+}
+
+@utility bg-aurora {
+  background-color: var(--color-night);
+  background-image:
+    radial-gradient(60% 50% at 15% 0%, rgb(124 58 237 / 0.45), transparent),
+    radial-gradient(45% 40% at 90% 20%, rgb(37 99 235 / 0.35), transparent),
+    radial-gradient(45% 45% at 60% 100%, rgb(236 72 153 / 0.3), transparent);
+}
+
+/* Gradient border: put on an element with a background; border shows the brand gradient. */
+@utility border-gradient {
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    linear-gradient(120deg, var(--color-brand-purple), var(--color-brand-blue), var(--color-brand-pink)) border-box;
+}
+
+@utility glass {
+  background: rgb(255 255 255 / 0.72);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  backdrop-filter: blur(18px) saturate(170%);
+  border: 1px solid rgb(255 255 255 / 0.8);
+}
+
+@utility glass-dark {
+  background: rgb(255 255 255 / 0.06);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid rgb(255 255 255 / 0.12);
+}
+
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(80 60 200 / 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(80 60 200 / 0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+@utility bg-grid-dark {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+@utility bg-mesh-light {
+  background-image:
+    radial-gradient(60% 50% at 12% 8%, rgb(124 58 237 / 0.18), transparent),
+    radial-gradient(50% 45% at 92% 18%, rgb(37 99 235 / 0.16), transparent),
+    radial-gradient(45% 40% at 72% 92%, rgb(236 72 153 / 0.15), transparent);
+}
+
+@utility bg-mesh-dark {
+  background-image:
+    radial-gradient(55% 45% at 10% 0%, rgb(124 58 237 / 0.4), transparent),
+    radial-gradient(45% 40% at 95% 30%, rgb(37 99 235 / 0.28), transparent),
+    radial-gradient(45% 40% at 60% 100%, rgb(236 72 153 / 0.24), transparent);
+}
+
+@utility bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+}
+
+/* Shine sweep on hover (used by primary buttons). */
+@utility shine {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    transform: translateX(-120%) skewX(-20deg);
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.35), transparent);
+    transition: transform 0.7s var(--ease-premium);
+  }
+  &:hover::after {
+    transform: translateX(120%) skewX(-20deg);
+  }
+}
+
+/* Resume headings use the font pairing's heading font (set as --rh on the resume). */
+@utility font-heading {
+  font-family: var(--rh, inherit);
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Inline-editing placeholder for empty fields on the resume. */
+.resume-editable:empty::before {
+  content: attr(data-placeholder);
+  opacity: 0.4;
+}
+
+/* ------------------------------------------------------------------ */
+/* Print: only the resume (used by "Download PDF" in the editor)      */
+/* ------------------------------------------------------------------ */
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  html,
+  body {
+    background: #fff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

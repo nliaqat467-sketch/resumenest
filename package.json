@@ -1,0 +1,44 @@
+{
+  "name": "resumenest",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:db": "bash supabase/tests/run-local.sh",
+    "templates:seed": "npx tsx scripts/generate-template-seed.ts",
+    "test:server": "node tests/server/build.cjs && SUPABASE_SERVICE_ROLE_KEY=service-role-test-key node tests/server/dist/test.cjs && node tests/server/build.cjs unconfigured && node tests/server/dist/test-unconfigured.cjs",
+    "test:ui": "node tests/ui/build.cjs && node tests/ui/test.cjs && node tests/ui/admin-test.cjs && node tests/ui/billing-test.cjs",
+    "test:devices": "node tests/ui/build.cjs && node tests/ui/devices-test.cjs",
+    "test:pdf": "node tests/ui/build.cjs && node tests/ui/pdf-test.cjs && node tests/ui/longcv-test.cjs",
+    "test:all": "npm run test:db && npm run test:server && npm run test:ui && npm run test:devices && npm run test:pdf",
+    "backup:db": "bash scripts/backup-db.sh",
+    "brand:images": "node scripts/generate-brand-images.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.6.1",
+    "@supabase/supabase-js": "^2.49.4",
+    "framer-motion": "^11.18.2",
+    "lucide-react": "^0.468.0",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.0",
+    "esbuild": "^0.28.0",
+    "playwright": "^1.63.0",
+    "sharp": "^0.34.0"
+  }
+}

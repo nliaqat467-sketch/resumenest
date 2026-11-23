@@ -1,0 +1,10 @@
+node_modules
+.next
+.env
+.env.local
+.env.*.local
+backups/
+tests/ui/dist/
+tests/ui/shots/
+tests/server/dist/
+*.tsbuildinfo
