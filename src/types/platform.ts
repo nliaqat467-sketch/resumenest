@@ -25,6 +25,14 @@ export interface PlatformSettings {
   usd_pkr_rate: number;
   renewal_reminder_days: number;
   past_due_grace_days: number;
+  /** Manual payments (JazzCash/Easypaisa/bank): shown publicly on checkout. Admin switches the plan after checking the screenshot. */
+  manual_payments_enabled: boolean;
+  manual_method: string;
+  manual_account_number: string;
+  manual_account_name: string;
+  /** WhatsApp number in international digits only, e.g. 923001234567. */
+  manual_whatsapp: string;
+  manual_instructions: string;
   updated_at: string;
 }
 

@@ -8,7 +8,7 @@ import { planById, pricingPlans } from "@/config/pricing";
 import { getBilling } from "@/lib/data/billing";
 import { getDashboardUser, requireAuthUser } from "@/lib/data/dashboard";
 import { paymentsStatus } from "@/lib/payments/config";
-import { ensureRuntime } from "@/lib/platform/load";
+import { getPlatformSettings } from "@/lib/platform/load";
 
 export const metadata: Metadata = { title: "Choose your plan", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
@@ -19,8 +19,18 @@ export default async function CheckoutPage({ searchParams }: { searchParams: Sea
   const params = await searchParams;
   const query = new URLSearchParams(Object.entries(params).filter((e): e is [string, string] => typeof e[1] === "string")).toString();
   await requireAuthUser(`/checkout${query ? `?${query}` : ""}`);
-  await ensureRuntime();
+  const settings = await getPlatformSettings();
   const [billing, user] = await Promise.all([getBilling(), getDashboardUser()]);
+  const manual =
+    settings?.manual_payments_enabled && settings.manual_account_number
+      ? {
+          method: settings.manual_method || "JazzCash",
+          accountNumber: settings.manual_account_number,
+          accountName: settings.manual_account_name,
+          whatsapp: settings.manual_whatsapp,
+          instructions: settings.manual_instructions,
+        }
+      : null;
   const plans = pricingPlans.filter((p) => p.tier !== "free");
   const country = user.country;
   const gateway = params.pay === "stripe" || params.pay === "safepay" ? params.pay : country === "Pakistan" ? "safepay" : "stripe";
@@ -50,6 +60,8 @@ export default async function CheckoutPage({ searchParams }: { searchParams: Sea
               effectivePlan={planById(billing.effectivePlan)}
               subscription={billing.subscription}
               availability={paymentsStatus()}
+              manual={manual}
+              customerEmail={user.email}
             />
           ) : (
             <p className="rounded-3xl bg-white p-6 text-ink-soft shadow-card">No paid plans are available right now.</p>

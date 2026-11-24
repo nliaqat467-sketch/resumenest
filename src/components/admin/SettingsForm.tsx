@@ -175,6 +175,32 @@ export function SettingsForm({ settings, canEdit, aiProvider, payments }: { sett
         </fieldset>
         <SaveButton name="Billing" keys={["business_name", "business_address", "business_tax_id", "invoice_footer", "usd_pkr_rate", "renewal_reminder_days", "past_due_grace_days"]} />
       </Panel>
+
+      <Panel title="Manual payments (JazzCash / Easypaisa / bank)" description="Shown on the checkout page. The customer pays you directly and sends the screenshot on WhatsApp. Then open Admin → Users, find them and change their plan." id="manual-payments">
+        <fieldset disabled={!canEdit} className="grid gap-3 sm:grid-cols-2">
+          <div className="sm:col-span-2">
+            <Toggle label="Accept manual payments" hint={s.manual_payments_enabled ? "ON — customers see your account details at checkout" : "Off"} checked={s.manual_payments_enabled} onChange={(v) => set("manual_payments_enabled", v)} />
+          </div>
+          <F label="Method name" hint="e.g. JazzCash, Easypaisa or Bank transfer">
+            <input value={s.manual_method} onChange={(e) => set("manual_method", e.target.value)} maxLength={40} className={adminInput} />
+          </F>
+          <F label="Account number" hint="Shown publicly to customers">
+            <input value={s.manual_account_number} onChange={(e) => set("manual_account_number", e.target.value)} maxLength={40} inputMode="tel" className={adminInput} />
+          </F>
+          <F label="Account name">
+            <input value={s.manual_account_name} onChange={(e) => set("manual_account_name", e.target.value)} maxLength={80} className={adminInput} />
+          </F>
+          <F label="WhatsApp number for screenshots" hint="e.g. 03001234567">
+            <input value={s.manual_whatsapp} onChange={(e) => set("manual_whatsapp", e.target.value)} maxLength={20} inputMode="tel" className={adminInput} />
+          </F>
+          <div className="sm:col-span-2">
+            <F label="Extra instructions (optional)">
+              <textarea value={s.manual_instructions} onChange={(e) => set("manual_instructions", e.target.value)} rows={2} maxLength={400} placeholder="e.g. Your plan is switched on within a few hours." className={`${adminInput} h-auto py-2`} />
+            </F>
+          </div>
+        </fieldset>
+        <SaveButton name="Manual payments" keys={["manual_payments_enabled", "manual_method", "manual_account_number", "manual_account_name", "manual_whatsapp", "manual_instructions"]} />
+      </Panel>
     </div>
   );
 }

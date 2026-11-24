@@ -416,6 +416,19 @@ export async function saveSettingsAction(input: Partial<PlatformSettings>): Prom
       payload[key] = v;
     }
   }
+  if (input.manual_payments_enabled !== undefined) payload.manual_payments_enabled = Boolean(input.manual_payments_enabled);
+  for (const [key, max] of [["manual_method", 40], ["manual_account_number", 40], ["manual_account_name", 80], ["manual_instructions", 400]] as const) {
+    if (input[key] !== undefined) payload[key] = text(input[key], max);
+  }
+  if (input.manual_whatsapp !== undefined) {
+    let v = text(input.manual_whatsapp, 30).replace(/\D/g, "");
+    if (v.startsWith("0")) v = `92${v.slice(1)}`; // Pakistani local format 03XX… → 923XX…
+    if (v && (v.length < 10 || v.length > 15)) return { ok: false, message: "Enter a valid WhatsApp number, e.g. 03001234567." };
+    payload.manual_whatsapp = v;
+  }
+  if (input.manual_payments_enabled && !(payload.manual_account_number ?? "") && input.manual_account_number !== undefined) {
+    return { ok: false, message: "Enter the account number customers should pay to." };
+  }
   const supabase = await db();
   const { error } = await supabase.rpc("admin_update_settings", { p_settings: payload });
   if (error) return { ok: false, message: friendly(error) };

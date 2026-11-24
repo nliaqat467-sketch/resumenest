@@ -1,0 +1,551 @@
+PASS  [mobile] / no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] / no console errors 
+PASS  [mobile] / has exactly one h1 (1)
+PASS  [mobile] /templates no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /templates no console errors 
+PASS  [mobile] /templates has exactly one h1 (1)
+PASS  [mobile] /templates/aurora no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /templates/aurora no console errors 
+PASS  [mobile] /templates/aurora has exactly one h1 (1)
+PASS  [mobile] /templates/scholarly no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /templates/scholarly no console errors 
+PASS  [mobile] /templates/scholarly has exactly one h1 (1)
+PASS  [mobile] /builder no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /builder no console errors 
+PASS  [mobile] /builder has exactly one h1 (1)
+PASS  [mobile] /design-system no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /design-system no console errors 
+PASS  [mobile] /design-system has exactly one h1 (1)
+PASS  [mobile] /forgot-password no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /forgot-password no console errors 
+PASS  [mobile] /forgot-password has exactly one h1 (1)
+PASS  [mobile] /reset-password no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /reset-password no console errors 
+PASS  [mobile] /reset-password has exactly one h1 (1)
+PASS  [mobile] /verify-email no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /verify-email no console errors 
+PASS  [mobile] /verify-email has exactly one h1 (1)
+PASS  [mobile] /onboarding no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /onboarding no console errors 
+PASS  [mobile] /onboarding has exactly one h1 (1)
+PASS  [mobile] /dashboard/resumes no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /dashboard/resumes no console errors 
+PASS  [mobile] /dashboard/resumes has exactly one h1 (1)
+PASS  [mobile] /dashboard/templates no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /dashboard/templates no console errors 
+PASS  [mobile] /dashboard/templates has exactly one h1 (1)
+PASS  [mobile] /dashboard/settings no horizontal overflow (scrollWidth 396 / 396) 
+PASS  [mobile] /dashboard/settings no console errors 
+PASS  [mobile] /dashboard/settings has exactly one h1 (1)
+PASS  [mobile] /dashboard/profile no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /dashboard/profile no console errors 
+PASS  [mobile] /dashboard/profile has exactly one h1 (1)
+PASS  [mobile] /dashboard/help no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /dashboard/help no console errors 
+PASS  [mobile] /dashboard/help has exactly one h1 (1)
+PASS  [mobile] /dashboard/ai-generator no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /dashboard/ai-generator no console errors 
+PASS  [mobile] /dashboard/ai-generator has exactly one h1 (1)
+PASS  [mobile] /dashboard/cover-letters no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /dashboard/cover-letters no console errors 
+PASS  [mobile] /dashboard/cover-letters has exactly one h1 (1)
+PASS  [mobile] /dashboard/ats-analyzer no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /dashboard/ats-analyzer no console errors 
+PASS  [mobile] /dashboard/ats-analyzer has exactly one h1 (1)
+PASS  [mobile] /features no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /features no console errors 
+PASS  [mobile] /features has exactly one h1 (1)
+PASS  [mobile] /pricing no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /pricing no console errors 
+PASS  [mobile] /pricing has exactly one h1 (1)
+PASS  [mobile] /login no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /login no console errors 
+PASS  [mobile] /login has exactly one h1 (1)
+PASS  [mobile] /register no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /register no console errors 
+PASS  [mobile] /register has exactly one h1 (1)
+PASS  [mobile] /dashboard no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /dashboard no console errors 
+PASS  [mobile] /dashboard has exactly one h1 (1)
+PASS  [mobile] /about no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /about no console errors 
+PASS  [mobile] /about has exactly one h1 (1)
+PASS  [mobile] /contact no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /contact no console errors 
+PASS  [mobile] /contact has exactly one h1 (1)
+PASS  [mobile] /privacy no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /privacy no console errors 
+PASS  [mobile] /privacy has exactly one h1 (1)
+PASS  [mobile] /terms no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /terms no console errors 
+PASS  [mobile] /terms has exactly one h1 (1)
+PASS  [mobile] /checkout no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /checkout no console errors 
+PASS  [mobile] /checkout has exactly one h1 (1)
+PASS  [mobile] /dashboard/billing no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /dashboard/billing no console errors 
+PASS  [mobile] /dashboard/billing has exactly one h1 (1)
+PASS  [mobile] /refunds no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /refunds no console errors 
+PASS  [mobile] /refunds has exactly one h1 (1)
+PASS  [mobile] /cookies no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /cookies no console errors 
+PASS  [mobile] /cookies has exactly one h1 (1)
+PASS  [mobile] /does-not-exist no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /does-not-exist no console errors 
+PASS  [mobile] /does-not-exist has exactly one h1 (1)
+PASS  [mobile] /__error no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /__error has exactly one h1 (1)
+PASS  [mobile] /__loading no horizontal overflow (scrollWidth 390 / 390) 
+PASS  [mobile] /__loading no console errors 
+PASS  [desktop] / no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] / no console errors 
+PASS  [desktop] / has exactly one h1 (1)
+PASS  [desktop] /templates no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /templates no console errors 
+PASS  [desktop] /templates has exactly one h1 (1)
+PASS  [desktop] /templates/aurora no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /templates/aurora no console errors 
+PASS  [desktop] /templates/aurora has exactly one h1 (1)
+PASS  [desktop] /templates/scholarly no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /templates/scholarly no console errors 
+PASS  [desktop] /templates/scholarly has exactly one h1 (1)
+PASS  [desktop] /builder no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /builder no console errors 
+PASS  [desktop] /builder has exactly one h1 (1)
+PASS  [desktop] /design-system no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /design-system no console errors 
+PASS  [desktop] /design-system has exactly one h1 (1)
+PASS  [desktop] /forgot-password no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /forgot-password no console errors 
+PASS  [desktop] /forgot-password has exactly one h1 (1)
+PASS  [desktop] /reset-password no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /reset-password no console errors 
+PASS  [desktop] /reset-password has exactly one h1 (1)
+PASS  [desktop] /verify-email no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /verify-email no console errors 
+PASS  [desktop] /verify-email has exactly one h1 (1)
+PASS  [desktop] /onboarding no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /onboarding no console errors 
+PASS  [desktop] /onboarding has exactly one h1 (1)
+PASS  [desktop] /dashboard/resumes no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /dashboard/resumes no console errors 
+PASS  [desktop] /dashboard/resumes has exactly one h1 (1)
+PASS  [desktop] /dashboard/templates no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /dashboard/templates no console errors 
+PASS  [desktop] /dashboard/templates has exactly one h1 (1)
+PASS  [desktop] /dashboard/settings no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /dashboard/settings no console errors 
+PASS  [desktop] /dashboard/settings has exactly one h1 (1)
+PASS  [desktop] /dashboard/profile no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /dashboard/profile no console errors 
+PASS  [desktop] /dashboard/profile has exactly one h1 (1)
+PASS  [desktop] /dashboard/help no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /dashboard/help no console errors 
+PASS  [desktop] /dashboard/help has exactly one h1 (1)
+PASS  [desktop] /dashboard/ai-generator no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /dashboard/ai-generator no console errors 
+PASS  [desktop] /dashboard/ai-generator has exactly one h1 (1)
+PASS  [desktop] /dashboard/cover-letters no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /dashboard/cover-letters no console errors 
+PASS  [desktop] /dashboard/cover-letters has exactly one h1 (1)
+PASS  [desktop] /dashboard/ats-analyzer no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /dashboard/ats-analyzer no console errors 
+PASS  [desktop] /dashboard/ats-analyzer has exactly one h1 (1)
+PASS  [desktop] /features no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /features no console errors 
+PASS  [desktop] /features has exactly one h1 (1)
+PASS  [desktop] /pricing no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /pricing no console errors 
+PASS  [desktop] /pricing has exactly one h1 (1)
+PASS  [desktop] /login no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /login no console errors 
+PASS  [desktop] /login has exactly one h1 (1)
+PASS  [desktop] /register no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /register no console errors 
+PASS  [desktop] /register has exactly one h1 (1)
+PASS  [desktop] /dashboard no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /dashboard no console errors 
+PASS  [desktop] /dashboard has exactly one h1 (1)
+PASS  [desktop] /about no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /about no console errors 
+PASS  [desktop] /about has exactly one h1 (1)
+PASS  [desktop] /contact no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /contact no console errors 
+PASS  [desktop] /contact has exactly one h1 (1)
+PASS  [desktop] /privacy no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /privacy no console errors 
+PASS  [desktop] /privacy has exactly one h1 (1)
+PASS  [desktop] /terms no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /terms no console errors 
+PASS  [desktop] /terms has exactly one h1 (1)
+PASS  [desktop] /checkout no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /checkout no console errors 
+PASS  [desktop] /checkout has exactly one h1 (1)
+PASS  [desktop] /dashboard/billing no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /dashboard/billing no console errors 
+PASS  [desktop] /dashboard/billing has exactly one h1 (1)
+PASS  [desktop] /refunds no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /refunds no console errors 
+PASS  [desktop] /refunds has exactly one h1 (1)
+PASS  [desktop] /cookies no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /cookies no console errors 
+PASS  [desktop] /cookies has exactly one h1 (1)
+PASS  [desktop] /does-not-exist no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /does-not-exist no console errors 
+PASS  [desktop] /does-not-exist has exactly one h1 (1)
+PASS  [desktop] /__error no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /__error has exactly one h1 (1)
+PASS  [desktop] /__loading no horizontal overflow (scrollWidth 1440 / 1440) 
+PASS  [desktop] /__loading no console errors 
+PASS  link / points to an existing page
+PASS  link /templates points to an existing page
+PASS  link /builder points to an existing page
+PASS  link /features points to an existing page
+PASS  link /pricing points to an existing page
+PASS  link /login points to an existing page
+PASS  link /register points to an existing page
+PASS  link /templates/aurora points to an existing page
+PASS  link /templates/noir points to an existing page
+PASS  link /templates/prism points to an existing page
+PASS  link /templates/bloom points to an existing page
+PASS  link /templates/mono points to an existing page
+PASS  link /templates/atelier points to an existing page
+PASS  link /templates/sovereign points to an existing page
+PASS  link /templates/meridian points to an existing page
+PASS  link /features#resume-generator points to an existing page
+PASS  link /features#resume-generator anchor #resume-generator exists
+PASS  link /features#ats-analyzer points to an existing page
+PASS  link /features#ats-analyzer anchor #ats-analyzer exists
+PASS  link /features#summary-writer points to an existing page
+PASS  link /features#summary-writer anchor #summary-writer exists
+PASS  link /features#experience-enhancer points to an existing page
+PASS  link /features#experience-enhancer anchor #experience-enhancer exists
+PASS  link /features#skills-assistant points to an existing page
+PASS  link /features#skills-assistant anchor #skills-assistant exists
+PASS  link /features#cover-letter points to an existing page
+PASS  link /features#cover-letter anchor #cover-letter exists
+PASS  link /features#job-matching points to an existing page
+PASS  link /features#job-matching anchor #job-matching exists
+PASS  link /features#interview-prep points to an existing page
+PASS  link /features#interview-prep anchor #interview-prep exists
+PASS  link /checkout?plan=premium&interval=monthly points to an existing page
+PASS  link /checkout?plan=pro&interval=monthly points to an existing page
+PASS  link /design-system points to an existing page
+PASS  link /about points to an existing page
+PASS  link /contact points to an existing page
+PASS  link /privacy points to an existing page
+PASS  link /terms points to an existing page
+PASS  link /refunds points to an existing page
+PASS  link /cookies points to an existing page
+PASS  link /templates/heritage points to an existing page
+PASS  link /templates/clarity points to an existing page
+PASS  link /templates/zenith points to an existing page
+PASS  link /templates/campus points to an existing page
+PASS  link /templates/scholarly points to an existing page
+PASS  link /templates/terminal points to an existing page
+PASS  link /templates/chronicle points to an existing page
+PASS  link /templates/faculty points to an existing page
+PASS  link /templates/vertex points to an existing page
+PASS  link /templates/pulse points to an existing page
+PASS  link /templates/galaxy points to an existing page
+PASS  link /templates/canvas points to an existing page
+PASS  link /templates/mosaic points to an existing page
+PASS  link /templates/sunrise points to an existing page
+PASS  link /templates/paper points to an existing page
+PASS  link /templates/swiss points to an existing page
+PASS  link /templates/line points to an existing page
+PASS  link /templates/regent points to an existing page
+PASS  link /templates/capital points to an existing page
+PASS  link /templates/summit points to an existing page
+PASS  link /templates/slate points to an existing page
+PASS  link /templates/metro points to an existing page
+PASS  link /templates/axis points to an existing page
+PASS  link /templates/ledger points to an existing page
+PASS  link /templates/charter points to an existing page
+PASS  link /templates/scholar points to an existing page
+PASS  link /templates/spark points to an existing page
+PASS  link /templates/standard points to an existing page
+PASS  link /builder?template=aurora&accent=%236d28d9&font=modern points to an existing page
+PASS  link /builder?template=scholarly&accent=%237f1d1d&font=elegant points to an existing page
+PASS  link /dashboard points to an existing page
+PASS  link /dashboard/resumes points to an existing page
+PASS  link /dashboard/templates points to an existing page
+PASS  link /dashboard/templates?view=saved points to an existing page
+PASS  link /dashboard/ai-generator points to an existing page
+PASS  link /dashboard/cover-letters points to an existing page
+PASS  link /dashboard/ats-analyzer points to an existing page
+PASS  link /dashboard/billing points to an existing page
+PASS  link /dashboard/settings points to an existing page
+PASS  link /dashboard/help points to an existing page
+PASS  link /checkout?plan=premium points to an existing page
+PASS  link /dashboard/profile points to an existing page
+PASS  link /dashboard/resumes?new=1 points to an existing page
+PASS  link /dashboard/settings#personal points to an existing page
+PASS  link /dashboard/settings#personal anchor #personal exists
+PASS  link /dashboard/settings#security points to an existing page
+PASS  link /dashboard/settings#security anchor #security exists
+PASS  link /dashboard/settings#preferences points to an existing page
+PASS  link /dashboard/settings#preferences anchor #preferences exists
+PASS  link /dashboard/settings#subscription points to an existing page
+PASS  link /dashboard/settings#subscription anchor #subscription exists
+PASS  link /dashboard/settings#account points to an existing page
+PASS  link /dashboard/settings#account anchor #account exists
+PASS  link /checkout?plan=pro points to an existing page
+PASS  link /forgot-password points to an existing page
+INFO  88 unique links checked
+PASS  mobile menu opens
+PASS  page scroll locked while menu open
+PASS  mobile menu closes with Escape
+PASS  template color swatch switches
+PASS  template preview modal opens
+PASS  preview modal closes with Escape
+PASS  editor showcase: font pairing changes
+PASS  editor showcase: layout changes the preview
+PASS  editor showcase: section toggle
+PASS  homepage category tab filters templates (Executive = 4)
+PASS  homepage template cards show Free/Premium label
+PASS  FAQ item expands
+PASS  FAQ previous item collapses
+PASS  pricing yearly toggle updates prices
+PASS  pricing shows yearly saving
+PASS  library: heading
+PASS  library: subtitle
+PASS  library: shows all 36 active templates (got 36)
+PASS  library: 14 Free / 22 Premium labels (got 14/22)
+PASS  library: category "Professional" filters (4)
+PASS  library: category "Modern" filters (4)
+PASS  library: category "Minimal" filters (4)
+PASS  library: category "Executive" filters (4)
+PASS  library: category "Creative" filters (5)
+PASS  library: category "Corporate" filters (4)
+PASS  library: category "Student & Graduate" filters (3)
+PASS  library: category "Experienced Professional" filters (3)
+PASS  library: category "Technology & IT" filters (3)
+PASS  library: category "Academic" filters (2)
+PASS  library: search by name
+PASS  library: empty state
+PASS  library: clear filters restores all
+PASS  library: access filter Free (14)
+PASS  library: color filter narrows results (27)
+PASS  library: newest sort puts newest first (Scholarly)
+PASS  library: popular sort uses selection counts
+PASS  library: all 36 thumbnails render CV content
+PASS  library: visitor sees sign-in prompt
+PASS  library: sign-up keeps chosen template
+PASS  library: login returns to the template
+PASS  library: visitor picking premium sees premium prompt
+PASS  library: premium prompt explains the upgrade (nothing charged without checkout)
+PASS  library: saved selection shows as Selected
+PASS  library: recommended puts onboarding style first
+PASS  library: free user picking premium gets upgrade prompt
+PASS  library: signed-in premium prompt has no sign-up button
+PASS  library: free user selects free template (toast)
+PASS  library: card switches to Selected
+PASS  library: premium user selects premium template
+PASS  detail: shows template name
+PASS  detail: demo content label
+PASS  detail: access info
+PASS  detail: text size changes preview
+PASS  detail: font choice applies
+PASS  detail: no photo controls for photo-free template
+PASS  detail: photo controls for photo template
+PASS  detail: post-login confirm banner
+PASS  detail: confirm saves selection
+PASS  detail: unknown slug shows not found
+PASS  builder: premium note on mobile editor for free plan
+PASS  builder: PDF download gated with upgrade prompt
+PASS  builder: Free plan keeps standard text size (basic customization)
+PASS  builder: premium plan has no gate
+PASS  builder: Premium gets the size chosen on the preview page
+PASS  dashboard: Browse Templates button
+PASS  dashboard: Browse Templates goes to library
+PASS  dashboard: shows saved template
+PASS  dashboard: 'Start a CV' with the saved template
+PASS  dashboard: empty template state
+PASS  register shows selected template
+PASS  register shows selected plan
+PASS  register: client validation highlights empty fields
+PASS  register: password checklist updates live (1 rule met)
+PASS  register: strong password meets all 5 rules
+PASS  register: show-password toggle works
+PASS  register: duplicate email shows log-in / reset options
+PASS  register: success → 'check your inbox' screen
+PASS  verify-email: resend shows confirmation
+PASS  login validates email
+PASS  login: wrong password shows an error
+PASS  login: unverified account gets a resend link
+PASS  login: Google button clearly disabled until configured
+PASS  login: success → dashboard
+PASS  forgot password: neutral message (doesn't reveal accounts)
+PASS  reset password: mismatch caught
+PASS  onboarding: summary shows answers
+PASS  onboarding: answers submitted to the server action
+PASS  onboarding: every question can be skipped
+PASS  dashboard: empty state for new users
+PASS  dashboard: subscription card shows Free plan
+PASS  dashboard: mobile drawer has full navigation + logout
+PASS  profile menu: My Profile, Settings, Subscription, Help, Logout
+PASS  quick action: import explains coming-soon state
+PASS  dashboard: empty CV state (browser draft is not shown as an account CV)
+PASS  My CVs: browser draft can be moved to the account
+PASS  My CVs: 'Not now' hides the offer
+PASS  templates: bookmark toggles instantly
+PASS  templates: save confirmation toast
+PASS  templates: Saved tab lists bookmarked templates
+PASS  dashboard templates: premium labels
+PASS  dashboard templates: premium select prompts upgrade
+PASS  dashboard templates: select free template
+PASS  settings: wrong current password is reported
+PASS  settings: profile save shows success toast
+PASS  settings: account deletion blocked until DELETE is typed
+PASS  settings: delete can be cancelled safely
+PASS  [mobile] My CVs: empty state
+PASS  [mobile] My CVs: shows Free plan quota
+PASS  [mobile] New CV: uses the template selected in Phase 4
+PASS  [mobile] editor: opens a saved account CV
+PASS  [mobile] editor: content tab visible on phone
+PASS  [mobile] editor: Undo disabled before any change
+PASS  [mobile] editor: shows unsaved/saving right after typing
+PASS  [mobile] editor: autosave stores the change (version 2)
+PASS  [mobile] editor: Undo restores the previous text in one step
+PASS  [mobile] editor: Redo re-applies it
+PASS  [mobile] editor: CV name saves from the header
+PASS  [mobile] editor: failed save shows Retry
+PASS  [mobile] editor: retries automatically and saves
+PASS  [mobile] editor: conflict detected, nothing overwritten
+PASS  [mobile] editor: other device's copy untouched until the user chooses
+PASS  [mobile] editor: 'Keep my version' saves the user's copy
+PASS  [mobile] editor: 'Load the other version' shows the latest copy
+PASS  [mobile] editor: photo uploads and is saved as an account photo URL
+PASS  [mobile] editor: no horizontal overflow
+PASS  [mobile] My CVs: lists the saved CV
+PASS  [mobile] My CVs: rename
+PASS  [mobile] My CVs: Free plan = 1 CV (limit message)
+PASS  [mobile] My CVs: New CV blocked on Free (explains why)
+PASS  [mobile] My CVs: duplicate blocked on Free (explains why)
+PASS  [mobile] My CVs: Premium shows unlimited
+PASS  [mobile] My CVs: duplicate (Premium)
+PASS  [mobile] My CVs: delete after confirmation
+PASS  [mobile] My CVs: no horizontal overflow
+PASS  [mobile] dashboard: recent CVs
+PASS  [mobile] dashboard: CV count stat shows the real number
+PASS  [mobile] dashboard: Free plan card shows $0 and PDF downloads left
+PASS  [mobile] dashboard: no AI credits anywhere
+PASS  [mobile] My CVs: offers to move the browser CV into the account
+PASS  [mobile] My CVs: browser CV moved into the account (offer disappears)
+PASS  [mobile] Phase 5 flows: no page errors 
+PASS  [desktop] My CVs: empty state
+PASS  [desktop] My CVs: shows Free plan quota
+PASS  [desktop] New CV: uses the template selected in Phase 4
+PASS  [desktop] editor: opens a saved account CV
+PASS  [desktop] editor: Undo disabled before any change
+PASS  [desktop] editor: shows unsaved/saving right after typing
+PASS  [desktop] editor: autosave stores the change (version 2)
+PASS  [desktop] editor: Undo restores the previous text in one step
+PASS  [desktop] editor: Redo re-applies it
+PASS  [desktop] editor: CV name saves from the header
+PASS  [desktop] editor: failed save shows Retry
+PASS  [desktop] editor: retries automatically and saves
+PASS  [desktop] editor: conflict detected, nothing overwritten
+PASS  [desktop] editor: other device's copy untouched until the user chooses
+PASS  [desktop] editor: 'Keep my version' saves the user's copy
+PASS  [desktop] editor: 'Load the other version' shows the latest copy
+PASS  [desktop] editor: photo uploads and is saved as an account photo URL
+PASS  [desktop] editor: no horizontal overflow
+PASS  [desktop] My CVs: lists the saved CV
+PASS  [desktop] My CVs: rename
+PASS  [desktop] My CVs: Free plan = 1 CV (limit message)
+PASS  [desktop] My CVs: New CV blocked on Free (explains why)
+PASS  [desktop] My CVs: duplicate blocked on Free (explains why)
+PASS  [desktop] My CVs: Premium shows unlimited
+PASS  [desktop] My CVs: duplicate (Premium)
+PASS  [desktop] My CVs: delete after confirmation
+PASS  [desktop] My CVs: no horizontal overflow
+PASS  [desktop] dashboard: recent CVs
+PASS  [desktop] dashboard: CV count stat shows the real number
+PASS  [desktop] dashboard: Free plan card shows $0 and PDF downloads left
+PASS  [desktop] dashboard: no AI credits anywhere
+PASS  [desktop] My CVs: offers to move the browser CV into the account
+PASS  [desktop] My CVs: browser CV moved into the account (offer disappears)
+PASS  [desktop] Phase 5 flows: no page errors 
+PASS  [mobile] AI editor: Free plan sees AI marked Premium
+PASS  [mobile] AI editor: Free plan gets an upgrade note (no AI call)
+PASS  [mobile] AI editor: nothing changed on Free
+PASS  [mobile] AI editor: without a key it says AI isn't switched on
+PASS  [mobile] AI summary: 3 options, no credits shown
+PASS  [mobile] AI summary: preview only until the user chooses
+PASS  [mobile] AI summary: 'Use this' applies it
+PASS  [mobile] AI summary: Undo restores the old summary
+PASS  [mobile] AI improve: shorter version applied
+PASS  [mobile] AI skills: added skill leaves the suggestion list
+PASS  [mobile] AI skills: skill added to the CV
+PASS  [mobile] AI achievements: replace list, [placeholders] kept for the user
+PASS  [mobile] AI editor: no horizontal overflow
+PASS  [mobile] ATS: AI review is Pro-only (Premium sees honest note)
+PASS  [mobile] ATS: instant score (82)
+PASS  [mobile] ATS: AI review needs a job description
+PASS  [mobile] ATS: job match % and missing keywords
+PASS  [mobile] ATS: Pro plan chip, AI review works
+PASS  [mobile] ATS: no horizontal overflow
+PASS  [mobile] cover letters: Free sees Pro note, AI disabled
+PASS  [mobile] cover letters: writing your own letter stays free
+PASS  [mobile] cover letters: Pro without a key → honest notice
+PASS  [mobile] cover letters: AI letter appears, editable
+PASS  [mobile] cover letters: saved to the list
+PASS  [mobile] cover letters: delete
+PASS  [mobile] cover letters: no horizontal overflow
+PASS  [mobile] AI generator: Pro-only
+PASS  [mobile] AI generator: too-short notes explained (no credits)
+PASS  [mobile] AI generator: creates a CV and opens it in the editor
+PASS  [mobile] AI flows: no page errors 
+PASS  [desktop] AI editor: Free plan sees AI marked Premium
+PASS  [desktop] AI editor: Free plan gets an upgrade note (no AI call)
+PASS  [desktop] AI editor: nothing changed on Free
+PASS  [desktop] AI editor: without a key it says AI isn't switched on
+PASS  [desktop] AI summary: 3 options, no credits shown
+PASS  [desktop] AI summary: preview only until the user chooses
+PASS  [desktop] AI summary: 'Use this' applies it
+PASS  [desktop] AI summary: Undo restores the old summary
+PASS  [desktop] AI improve: shorter version applied
+PASS  [desktop] AI skills: added skill leaves the suggestion list
+PASS  [desktop] AI skills: skill added to the CV
+PASS  [desktop] AI achievements: replace list, [placeholders] kept for the user
+PASS  [desktop] AI editor: no horizontal overflow
+PASS  [desktop] ATS: AI review is Pro-only (Premium sees honest note)
+PASS  [desktop] ATS: instant score (82)
+PASS  [desktop] ATS: AI review needs a job description
+PASS  [desktop] ATS: job match % and missing keywords
+PASS  [desktop] ATS: Pro plan chip, AI review works
+PASS  [desktop] ATS: no horizontal overflow
+PASS  [desktop] cover letters: Free sees Pro note, AI disabled
+PASS  [desktop] cover letters: writing your own letter stays free
+PASS  [desktop] cover letters: Pro without a key → honest notice
+PASS  [desktop] cover letters: AI letter appears, editable
+PASS  [desktop] cover letters: saved to the list
+PASS  [desktop] cover letters: delete
+PASS  [desktop] cover letters: no horizontal overflow
+PASS  [desktop] AI generator: Pro-only
+PASS  [desktop] AI generator: too-short notes explained (no credits)
+PASS  [desktop] AI generator: creates a CV and opens it in the editor
+PASS  [desktop] AI flows: no page errors 
+PASS  AI: visitors are asked to log in
+PASS  PDF: visitors are asked to create a free account
+PASS  PDF: Free plan downloads 3 times and is told what's left
+PASS  PDF: 4th download this month blocked with a clear message
+PASS  PDF: print copy only exists after an allowed download
+PASS  PDF: Premium downloads are unlimited
+PASS  design: Free plan explains basic customization
+PASS  design: Free plan can't pick other fonts (locked)
+PASS  design: text size locked on Free
+PASS  design: Premium has every option unlocked
+PASS  builder opens the template from the link
+PASS  custom skill appears on the resume
+PASS  uploaded photo appears on the resume
+PASS  editing text on the resume updates the form
+PASS  '+ Skill' on the template adds a skill
+PASS  switching template keeps working
+PASS  resume is saved and restored after reload
+PASS  print view shows one A4 resume (794x1121)
+PASS  builder has no page errors 
+PASS  mobile builder preview has no horizontal overflow
