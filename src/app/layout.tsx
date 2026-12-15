@@ -59,6 +59,11 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   const runtime = await ensureRuntime();
   return (
     <html lang="en" className={fontVariables}>
+      <head>
+        {/* Google Search Console ownership verification — keep permanently. Rendered statically so it is
+            always inside <head> (async metadata is streamed and can land in <body>). */}
+        <meta name="google-site-verification" content="X0lG53J1Cjf8gNZZLiK-yOBQMxkRW-zkEUXsrcI9Jdo" />
+      </head>
       <body className="min-h-screen font-sans antialiased">
         <RuntimeSync data={runtime} />
         {runtime?.settings ? <AnnouncementBar settings={runtime.settings} /> : null}
